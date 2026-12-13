@@ -1,0 +1,2086 @@
+{
+ "panel28_incumbent3": {
+  "deterministic/wide": {
+   "n_dims": 38,
+   "nn_median": 3.8289,
+   "n_comparison": 14,
+   "n_match": 3,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.187,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.446,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.0038,
+     "within_threshold": false,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6953,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.1366,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5855,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.4507,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6056,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.4291,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5944,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0566,
+     "within_threshold": false,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": false
+    }
+   ]
+  },
+  "deterministic/narrow": {
+   "n_dims": 38,
+   "nn_median": 3.8289,
+   "n_comparison": 14,
+   "n_match": 3,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.187,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.446,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.0038,
+     "within_threshold": false,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6953,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.1366,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5855,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.4507,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6056,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.4291,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5944,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0566,
+     "within_threshold": false,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": false
+    }
+   ]
+  },
+  "deterministic/literal": {
+   "n_dims": 38,
+   "nn_median": 3.8289,
+   "n_comparison": 25,
+   "n_match": 0,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.187,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.446,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "sarin (GB)",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.0038,
+     "within_threshold": false,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6953,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.1366,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5855,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "cyanogen chloride (CK)",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.4507,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "hydrogen cyanide (AC)",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6056,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.4291,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5944,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0566,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "sulfur mustard (HD)",
+     "match": false
+    }
+   ]
+  },
+  "legacy/wide": {
+   "n_dims": 39,
+   "nn_median": 3.8439,
+   "n_comparison": 14,
+   "n_match": 4,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1706,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4446,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.9948,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7404,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.1407,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5873,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.4463,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6002,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.4326,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5167,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0597,
+     "within_threshold": false,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": false
+    }
+   ]
+  },
+  "legacy/narrow": {
+   "n_dims": 39,
+   "nn_median": 3.8439,
+   "n_comparison": 14,
+   "n_match": 4,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1706,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4446,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.9948,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7404,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.1407,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5873,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.4463,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6002,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.4326,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5167,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0597,
+     "within_threshold": false,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": false
+    }
+   ]
+  },
+  "legacy/literal": {
+   "n_dims": 39,
+   "nn_median": 3.8439,
+   "n_comparison": 25,
+   "n_match": 1,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1706,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4446,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "cyclosarin (GF)",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.9948,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7404,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.1407,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5873,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "cyanogen chloride (CK)",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.4463,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "hydrogen cyanide (AC)",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6002,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.4326,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5167,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0597,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "sulfur mustard (HD)",
+     "match": false
+    }
+   ]
+  }
+ },
+ "panel35_incumbent3": {
+  "deterministic/wide": {
+   "n_dims": 41,
+   "nn_median": 3.5594,
+   "n_comparison": 21,
+   "n_match": 0,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1805,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "DFP",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4583,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "DFP",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.532,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "DCNP",
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5899,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "CEES",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.3506,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7204,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5814,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6623,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.7811,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.6041,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "DFP",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0364,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "deterministic/narrow": {
+   "n_dims": 41,
+   "nn_median": 3.5594,
+   "n_comparison": 16,
+   "n_match": 3,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1805,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4583,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.532,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "dichlorvos",
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5899,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.3506,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7204,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5814,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6623,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.7811,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.6041,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0364,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "deterministic/literal": {
+   "n_dims": 41,
+   "nn_median": 3.5594,
+   "n_comparison": 32,
+   "n_match": 0,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1805,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4583,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "sarin (GB)",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.532,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "DCNP",
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5899,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "CEES",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.3506,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7204,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "cyanogen chloride (CK)",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5814,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "hydrogen cyanide (AC)",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6623,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.7811,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.6041,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DPGME",
+     "d_norm": 3.0364,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "legacy/wide": {
+   "n_dims": 41,
+   "nn_median": 3.5258,
+   "n_comparison": 21,
+   "n_match": 0,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1803,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "DFP",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4416,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "DFP",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.5485,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "DCNP",
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6336,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "CEES",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.3591,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7409,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5976,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6783,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.8216,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5646,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "DFP",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.9714,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "legacy/narrow": {
+   "n_dims": 41,
+   "nn_median": 3.5258,
+   "n_comparison": 16,
+   "n_match": 3,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1803,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4416,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.5485,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "dichlorvos",
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6336,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "n-hexane",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.3591,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7409,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5976,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6783,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.8216,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5646,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.9714,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "legacy/literal": {
+   "n_dims": 41,
+   "nn_median": 3.5258,
+   "n_comparison": 32,
+   "n_match": 0,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.1803,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.4416,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "sarin (GB)",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.5485,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "DCNP",
+     "match": false
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6336,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "CEES",
+     "match": false
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 2.3591,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7409,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "cyanogen chloride (CK)",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5976,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "hydrogen cyanide (AC)",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6783,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.8216,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DMMP",
+     "d_norm": 1.5646,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DMMP",
+     "d_norm": 2.9714,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  }
+ },
+ "panel35_incumbent_plus_lit8": {
+  "deterministic/wide": {
+   "n_dims": 41,
+   "nn_median": 3.5594,
+   "n_comparison": 16,
+   "n_match": 5,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0558,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0051,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DCNP",
+     "d_norm": 1.7686,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "CEES",
+     "d_norm": 0.5338,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "CEES",
+     "d_norm": 2.3449,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7204,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5814,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6623,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7373,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.1116,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DFP",
+     "d_norm": 2.7663,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "deterministic/narrow": {
+   "n_dims": 41,
+   "nn_median": 3.5594,
+   "n_comparison": 16,
+   "n_match": 5,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0558,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0051,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DCNP",
+     "d_norm": 1.7686,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "CEES",
+     "d_norm": 0.5338,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "CEES",
+     "d_norm": 2.3449,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7204,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5814,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6623,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7373,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.1116,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DFP",
+     "d_norm": 2.7663,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "deterministic/literal": {
+   "n_dims": 41,
+   "nn_median": 3.5594,
+   "n_comparison": 27,
+   "n_match": 2,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0558,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0051,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "sarin (GB)",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DCNP",
+     "d_norm": 1.7686,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "CEES",
+     "d_norm": 0.5338,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "CEES",
+     "d_norm": 2.3449,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7204,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "cyanogen chloride (CK)",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5814,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "hydrogen cyanide (AC)",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6623,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7373,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.1116,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DFP",
+     "d_norm": 2.7663,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "legacy/wide": {
+   "n_dims": 41,
+   "nn_median": 3.5258,
+   "n_comparison": 16,
+   "n_match": 5,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0702,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DCNP",
+     "d_norm": 1.7851,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "CEES",
+     "d_norm": 0.542,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "CEES",
+     "d_norm": 2.3434,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7409,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5976,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6783,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7683,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.1199,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7456,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "legacy/narrow": {
+   "n_dims": 41,
+   "nn_median": 3.5258,
+   "n_comparison": 16,
+   "n_match": 5,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0702,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DCNP",
+     "d_norm": 1.7851,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "CEES",
+     "d_norm": 0.542,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "CEES",
+     "d_norm": 2.3434,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7409,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5976,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "acetonitrile",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6783,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7683,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.1199,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7456,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  },
+  "legacy/literal": {
+   "n_dims": 41,
+   "nn_median": 3.5258,
+   "n_comparison": 27,
+   "n_match": 2,
+   "agents": [
+    {
+     "agent": "sarin (GB)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0702,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "soman (GD)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.0,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "sarin (GB)",
+     "match": false
+    },
+    {
+     "agent": "tabun (GA)",
+     "nearest_simulant": "DCNP",
+     "d_norm": 1.7851,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "sulfur mustard (HD)",
+     "nearest_simulant": "CEES",
+     "d_norm": 0.542,
+     "within_threshold": true,
+     "beats_comparison_set": true,
+     "blocker": null,
+     "match": true
+    },
+    {
+     "agent": "lewisite 1 (L)",
+     "nearest_simulant": "CEES",
+     "d_norm": 2.3434,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "p-dichlorobenzene",
+     "match": false
+    },
+    {
+     "agent": "hydrogen cyanide (AC)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.7409,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "cyanogen chloride (CK)",
+     "match": false
+    },
+    {
+     "agent": "cyanogen chloride (CK)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.5976,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "hydrogen cyanide (AC)",
+     "match": false
+    },
+    {
+     "agent": "phosgene (CG)",
+     "nearest_simulant": "dichloromethane",
+     "d_norm": 1.6783,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "ethyl acetate",
+     "match": false
+    },
+    {
+     "agent": "chloropicrin (PS)",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7683,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "chloroform",
+     "match": false
+    },
+    {
+     "agent": "cyclosarin (GF)",
+     "nearest_simulant": "DFP",
+     "d_norm": 1.1199,
+     "within_threshold": true,
+     "beats_comparison_set": false,
+     "blocker": "soman (GD)",
+     "match": false
+    },
+    {
+     "agent": "VX",
+     "nearest_simulant": "DCP",
+     "d_norm": 2.7456,
+     "within_threshold": false,
+     "beats_comparison_set": false,
+     "blocker": "malathion",
+     "match": false
+    }
+   ]
+  }
+ },
+ "panel_swap": {
+  "n_added": 7,
+  "added": [
+   {
+    "name": "DCP",
+    "klass": "literature_simulant"
+   },
+   {
+    "name": "DFP",
+    "klass": "literature_simulant"
+   },
+   {
+    "name": "DCNP",
+    "klass": "literature_simulant"
+   },
+   {
+    "name": "CEES",
+    "klass": "literature_simulant"
+   },
+   {
+    "name": "methyl salicylate",
+    "klass": "literature_simulant"
+   },
+   {
+    "name": "dichlorvos",
+    "klass": "interferent"
+   },
+   {
+    "name": "malathion",
+    "klass": "interferent"
+   }
+  ],
+  "n_added_by_class": {
+   "literature_simulant": 5,
+   "interferent": 2
+  },
+  "n_kept_28": 38,
+  "n_kept_35": 41,
+  "n_kept_common": 37,
+  "nn_median_28": 3.8289044949365705,
+  "nn_median_35": 3.5594247868424618,
+  "common_pairs": 378,
+  "common_pair_rel_change_median": 0.08567177905924112,
+  "common_pair_rel_change_max": 0.3004258922806035,
+  "far_quartile_n": 105,
+  "far_quartile_rel_change_median": 0.10547856280377198,
+  "incumbent_distance": [
+   {
+    "agent": "VX",
+    "nearest_28": "DPGME",
+    "d_28": 3.056608670198334,
+    "nearest_35": "DPGME",
+    "d_35": 3.036392893395003,
+    "identity_changed": false,
+    "rel_change": 0.006613792926923526
+   },
+   {
+    "agent": "chloropicrin (PS)",
+    "nearest_28": "DMMP",
+    "d_28": 2.4290846842727265,
+    "nearest_35": "DMMP",
+    "d_35": 2.7811101061119388,
+    "identity_changed": false,
+    "rel_change": 0.14492101659461473
+   },
+   {
+    "agent": "cyanogen chloride (CK)",
+    "nearest_28": "dichloromethane",
+    "d_28": 1.4506837905693446,
+    "nearest_35": "dichloromethane",
+    "d_35": 1.58142520224078,
+    "identity_changed": false,
+    "rel_change": 0.09012399016337239
+   },
+   {
+    "agent": "cyclosarin (GF)",
+    "nearest_28": "DMMP",
+    "d_28": 1.5944430020938436,
+    "nearest_35": "DMMP",
+    "d_35": 1.6041335707187117,
+    "identity_changed": false,
+    "rel_change": 0.006077714043175124
+   },
+   {
+    "agent": "hydrogen cyanide (AC)",
+    "nearest_28": "dichloromethane",
+    "d_28": 1.5855074931654698,
+    "nearest_35": "dichloromethane",
+    "d_35": 1.7203869751847594,
+    "identity_changed": false,
+    "rel_change": 0.08507022678902787
+   },
+   {
+    "agent": "lewisite 1 (L)",
+    "nearest_28": "dichloromethane",
+    "d_28": 2.1366120411632052,
+    "nearest_35": "dichloromethane",
+    "d_35": 2.3505767552477854,
+    "identity_changed": false,
+    "rel_change": 0.10014205197874594
+   },
+   {
+    "agent": "phosgene (CG)",
+    "nearest_28": "dichloromethane",
+    "d_28": 1.6055968920196118,
+    "nearest_35": "dichloromethane",
+    "d_35": 1.6622854594767906,
+    "identity_changed": false,
+    "rel_change": 0.035306849271408806
+   },
+   {
+    "agent": "sarin (GB)",
+    "nearest_28": "DMMP",
+    "d_28": 1.1870241517919833,
+    "nearest_35": "DMMP",
+    "d_35": 1.1805059607066135,
+    "identity_changed": false,
+    "rel_change": 0.005491203422887081
+   },
+   {
+    "agent": "soman (GD)",
+    "nearest_28": "DMMP",
+    "d_28": 1.446017211501039,
+    "nearest_35": "DMMP",
+    "d_35": 1.458257305402467,
+    "identity_changed": false,
+    "rel_change": 0.008464694475332116
+   },
+   {
+    "agent": "sulfur mustard (HD)",
+    "nearest_28": "dichloromethane",
+    "d_28": 1.6952772224031787,
+    "nearest_35": "dichloromethane",
+    "d_35": 1.5898693220636808,
+    "identity_changed": false,
+    "rel_change": 0.062177382522767874
+   },
+   {
+    "agent": "tabun (GA)",
+    "nearest_28": "DMMP",
+    "d_28": 2.0037766276589544,
+    "nearest_35": "DMMP",
+    "d_35": 2.532023434709124,
+    "identity_changed": false,
+    "rel_change": 0.2636255956669827
+   }
+  ],
+  "incumbent_rel_change_median": 0.062177382522767874,
+  "incumbent_rel_change_max": 0.2636255956669827,
+  "incumbent_rel_change_max_agent": "tabun (GA)",
+  "n_identity_changed": 0
+ }
+}

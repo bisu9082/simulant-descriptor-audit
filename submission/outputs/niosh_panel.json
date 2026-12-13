@@ -1,0 +1,1009 @@
+{
+ "generated_by": "niosh_panel.py",
+ "added_to_comparison_pool": [
+  "2-chloroethyl phenyl sulfide",
+  "2-chloroethyl cyclohexyl sulfide",
+  "di-n-butyl sulfide",
+  "1,6-dichlorohexane",
+  "bis(4-chlorobutyl) ether",
+  "DEMP",
+  "DEEP",
+  "DIMP",
+  "TEP",
+  "2,4-dichlorophenol"
+ ],
+ "smiles": {
+  "2-chloroethyl phenyl sulfide": "ClCCSc1ccccc1",
+  "2-chloroethyl cyclohexyl sulfide": "ClCCSC1CCCCC1",
+  "di-n-butyl sulfide": "CCCCSCCCC",
+  "1,6-dichlorohexane": "ClCCCCCCCl",
+  "bis(4-chlorobutyl) ether": "ClCCCCOCCCCCl",
+  "DEMP": "CCOP(C)(=O)OCC",
+  "DEEP": "CCOP(CC)(=O)OCC",
+  "DIMP": "CC(C)OP(C)(=O)OC(C)C",
+  "TEP": "CCOP(=O)(OCC)OCC",
+  "2,4-dichlorophenol": "Oc1ccc(Cl)cc1Cl"
+ },
+ "iupac_like": {
+  "2-chloroethyl phenyl sulfide": "2-chloroethyl phenyl sulfide",
+  "2-chloroethyl cyclohexyl sulfide": "2-chloroethyl cyclohexyl sulfide",
+  "di-n-butyl sulfide": "di-n-butyl sulfide",
+  "1,6-dichlorohexane": "1,6-dichlorohexane",
+  "bis(4-chlorobutyl) ether": "bis(4-chlorobutyl) ether",
+  "DEMP": "diethyl methanephosphonate",
+  "DEEP": "diethyl ethanephosphonate",
+  "DIMP": "diisopropyl methylphosphonate",
+  "TEP": "triethyl phosphate",
+  "2,4-dichlorophenol": "2,4-dichlorophenol"
+ },
+ "authority": "NIOSH/NPPTL CWA simulant programme (31 July 2002, draft for discussion), candidate list for barrier-material permeation testing: eleven compounds, of which DMMP alone is on either of our panels. See Supporting Information Section meth:niosh.",
+ "designated_set": "incumbent three in the baseline and the two all-added runs; a fourth run designates DIMP as well — see each run's own designated field",
+ "spaces_extended": [
+  "structural"
+ ],
+ "spaces_not_extended": [
+  "electronic3",
+  "merged"
+ ],
+ "why_not_extended": "전자 좌표는 xtb 반경험 계산이 필요하고 그 바이너리가 저장소에 없으며 기존 캐시의 생성 버전도 기록돼 있지 않다. 다른 버전으로 계산하면 한 거리공간에 두 바이너리의 출력이 섞인다.",
+ "n_candidates_in_source": 11,
+ "n_on_our_panels": 1,
+ "n_added": 10,
+ "abbreviation_collision": "NIOSH 'DCP' = 2,4-dichlorophenol; this paper's panel 'DCP' = diethyl chlorophosphate. The earlier version of this analysis added only four compounds because the match was made on abbreviations.",
+ "status": "reported rather than adopted",
+ "panels": {
+  "panel28_incumbent3": {
+   "baseline": {
+    "p": {
+     "mean_diff": 0.027941176470588237,
+     "median_diff": 0.11029411764705882,
+     "mean_logratio": 0.11323529411764706,
+     "mean_dsim": 0.054411764705882354,
+     "n_closer": 0.11029411764705882,
+     "n_valid": 0.2161764705882353
+    },
+    "n_perm": 680,
+    "nn_median": 3.3991187408572747,
+    "null_mean": {
+     "mean_diff": 1.338084620962121,
+     "median_diff": 1.502971463998177,
+     "mean_logratio": 0.2207787367160792,
+     "mean_dsim": 7.518717422054632,
+     "n_closer": -1.9411764705882353,
+     "n_valid": -1.2352941176470589
+    },
+    "n_valid": 3,
+    "observed": {
+     "mean_diff": 0.19534354747424018,
+     "median_diff": 0.5561170108620885,
+     "mean_logratio": 0.08113344780636339,
+     "mean_dsim": 6.840795774667281,
+     "n_closer": -5.0,
+     "n_valid": -3.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.4423671088194645,
+      "d_blocker": 6.420544051835998,
+      "blocker": "ethyl acetate",
+      "matched": true
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 5.444761952588281,
+      "d_blocker": 7.197289425095437,
+      "blocker": "n-hexane",
+      "matched": true
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 7.3393189650220645,
+      "d_blocker": 8.636699326828058,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 6.248397472394651,
+      "d_blocker": 5.321850528399362,
+      "blocker": "n-hexane",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 8.12615317982363,
+      "d_blocker": 7.160057763409795,
+      "blocker": "p-dichlorobenzene",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.001042006300969,
+      "d_blocker": 3.1479347379742144,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.312315860417155,
+      "d_blocker": 3.1612240313473614,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 5.970466015134553,
+      "d_blocker": 3.860666082909586,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 8.92403795705238,
+      "d_blocker": 8.367920946190292,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 6.037847747651434,
+      "d_blocker": 6.758165017562342,
+      "blocker": "n-hexane",
+      "matched": true
+     },
+     {
+      "agent": "VX",
+      "d_sim": 11.402045256135505,
+      "d_blocker": 13.067622587571,
+      "blocker": "n-hexane",
+      "matched": false
+     }
+    ],
+    "n_compounds": 28,
+    "n_dims": 35,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME"
+    ]
+   },
+   "plus_all_recomputed": {
+    "p": {
+     "mean_diff": 0.36034188034188036,
+     "median_diff": 0.39042735042735044,
+     "mean_logratio": 0.41606837606837604,
+     "mean_dsim": 0.30495726495726494,
+     "n_closer": 1.0,
+     "n_valid": 1.0
+    },
+    "n_perm": 2925,
+    "nn_median": 3.1966611811124683,
+    "null_mean": {
+     "mean_diff": 1.799803645892948,
+     "median_diff": 1.7563272263225962,
+     "mean_logratio": 0.31241850230790313,
+     "mean_dsim": 7.438704531931859,
+     "n_closer": -1.2222222222222223,
+     "n_valid": -0.7777777777777778
+    },
+    "n_valid": 0,
+    "observed": {
+     "mean_diff": 1.5668968775517385,
+     "median_diff": 1.325347614817388,
+     "mean_logratio": 0.2980220536434432,
+     "mean_dsim": 7.130377424491662,
+     "n_closer": 0.0,
+     "n_valid": 0.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.587537433025495,
+      "d_blocker": 4.345593565869142,
+      "blocker": "DEMP",
+      "matched": false
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 5.589956792648081,
+      "d_blocker": 4.414231381486565,
+      "blocker": "DIMP",
+      "matched": false
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 7.949560554065162,
+      "d_blocker": 7.739339332253469,
+      "blocker": "DEEP",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 5.479477475372849,
+      "d_blocker": 2.609119085577932,
+      "blocker": "2-chloroethyl cyclohexyl sulfide",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 8.89820491715073,
+      "d_blocker": 7.913430257271444,
+      "blocker": "p-dichlorobenzene",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.40419976130135,
+      "d_blocker": 3.4484267049058244,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.752532151304385,
+      "d_blocker": 3.49414924373055,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 6.56437711745713,
+      "d_blocker": 4.088740320843343,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 9.420031060180664,
+      "d_blocker": 9.164674674341818,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 6.116021265717678,
+      "d_blocker": 4.79067365090029,
+      "blocker": "DIMP",
+      "matched": false
+     },
+     {
+      "agent": "VX",
+      "d_sim": 11.672253141184754,
+      "d_blocker": 9.189907799158778,
+      "blocker": "DIMP",
+      "matched": false
+     }
+    ],
+    "n_compounds": 38,
+    "n_dims": 36,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME"
+    ]
+   },
+   "plus_all_columns_fixed": {
+    "p": {
+     "mean_diff": 0.37264957264957266,
+     "median_diff": 0.4222222222222222,
+     "mean_logratio": 0.4471794871794872,
+     "mean_dsim": 0.3217094017094017,
+     "n_closer": 1.0,
+     "n_valid": 1.0
+    },
+    "n_perm": 2925,
+    "nn_median": 3.213082529073403,
+    "null_mean": {
+     "mean_diff": 1.706663418582124,
+     "median_diff": 1.6226809042245616,
+     "mean_logratio": 0.3018532086426931,
+     "mean_dsim": 7.323833920864479,
+     "n_closer": -1.2222222222222223,
+     "n_valid": -0.7777777777777778
+    },
+    "n_valid": 0,
+    "observed": {
+     "mean_diff": 1.5266492526725548,
+     "median_diff": 1.376396135033481,
+     "mean_logratio": 0.2959505180678038,
+     "mean_dsim": 7.0719949084523686,
+     "n_closer": 0.0,
+     "n_valid": 0.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.593221913258223,
+      "d_blocker": 4.355671682818478,
+      "blocker": "DEMP",
+      "matched": false
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 5.55125911742826,
+      "d_blocker": 4.4082256478235635,
+      "blocker": "DIMP",
+      "matched": false
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 7.946962616175578,
+      "d_blocker": 7.748417588340066,
+      "blocker": "DEEP",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 5.534972128186539,
+      "d_blocker": 2.564760225413472,
+      "blocker": "2-chloroethyl cyclohexyl sulfide",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 8.815291639834324,
+      "d_blocker": 7.84545912878381,
+      "blocker": "1,6-dichlorohexane",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.419483239216735,
+      "d_blocker": 3.4534809911906743,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.756152814150155,
+      "d_blocker": 3.49425715120936,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 6.5648436663906935,
+      "d_blocker": 4.096218340180227,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 9.173699131867417,
+      "d_blocker": 9.159318550953204,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 6.162711090511936,
+      "d_blocker": 4.786314955478455,
+      "blocker": "DEMP",
+      "matched": false
+     },
+     {
+      "agent": "VX",
+      "d_sim": 11.273346635956196,
+      "d_blocker": 9.086677951386646,
+      "blocker": "DIMP",
+      "matched": false
+     }
+    ],
+    "n_compounds": 38,
+    "n_dims": 35,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME"
+    ]
+   },
+   "plus_all_dimp_designated": {
+    "p": {
+     "mean_diff": 0.20660968660968662,
+     "median_diff": 0.06826210826210827,
+     "mean_logratio": 0.30974358974358973,
+     "mean_dsim": 0.18991452991452992,
+     "n_closer": 0.24649572649572649,
+     "n_valid": 0.31994301994301994
+    },
+    "n_perm": 17550,
+    "nn_median": 3.1966611811124683,
+    "null_mean": {
+     "mean_diff": 1.4745157895872032,
+     "median_diff": 1.41731677208458,
+     "mean_logratio": 0.26228040214765397,
+     "mean_dsim": 7.141060313103762,
+     "n_closer": -1.6296296296296295,
+     "n_valid": -1.037037037037037
+    },
+    "n_valid": 2,
+    "observed": {
+     "mean_diff": 1.025856372974735,
+     "median_diff": 0.2553563858388461,
+     "mean_logratio": 0.21988903009685276,
+     "mean_dsim": 6.677339391036671,
+     "n_closer": -3.0,
+     "n_valid": -2.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.587537433025495,
+      "d_blocker": 4.345593565869142,
+      "blocker": "DEMP",
+      "matched": false
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 4.414231381486565,
+      "d_blocker": 4.7466927694363195,
+      "blocker": "DEMP",
+      "matched": true
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 7.949560554065162,
+      "d_blocker": 7.739339332253469,
+      "blocker": "DEEP",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 5.479477475372849,
+      "d_blocker": 2.609119085577932,
+      "blocker": "2-chloroethyl cyclohexyl sulfide",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 8.89820491715073,
+      "d_blocker": 7.913430257271444,
+      "blocker": "p-dichlorobenzene",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.40419976130135,
+      "d_blocker": 3.4484267049058244,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.752532151304385,
+      "d_blocker": 3.49414924373055,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 6.56437711745713,
+      "d_blocker": 4.088740320843343,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 9.420031060180664,
+      "d_blocker": 9.164674674341818,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 4.79067365090029,
+      "d_blocker": 4.795253052240728,
+      "blocker": "DEMP",
+      "matched": true
+     },
+     {
+      "agent": "VX",
+      "d_sim": 9.189907799158778,
+      "d_blocker": 9.820894192210744,
+      "blocker": "DEEP",
+      "matched": false
+     }
+    ],
+    "n_compounds": 38,
+    "n_dims": 36,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME",
+     "DIMP"
+    ],
+    "misread_against_k3_null": {
+     "note": "k=3 귀무에 k=4 관측을 대고 읽은 값. 군크기가 다르면 k 개 추출의 최소값 분포가 달라지므로 기준분포가 아니다. 보고값이 아니라 오독의 크기를 적는다.",
+     "observed_k4": 1.025856372974735,
+     "null_mean_k3": 1.799803645892948,
+     "null_mean_k4": 1.4745157895872032,
+     "p_if_read_against_k3": 0.07452991452991453,
+     "p_correct_k4": 0.20660968660968662
+    }
+   },
+   "columns_only_in_baseline": [
+    "chi1v"
+   ],
+   "columns_only_in_extended": [
+    "chi2v",
+    "is_organophosphorus"
+   ]
+  },
+  "panel35_incumbent3": {
+   "baseline": {
+    "p": {
+     "mean_diff": 0.35079051383399207,
+     "median_diff": 0.32608695652173914,
+     "mean_logratio": 0.4199604743083004,
+     "mean_dsim": 0.25691699604743085,
+     "n_closer": 1.0,
+     "n_valid": 1.0
+    },
+    "n_perm": 2024,
+    "nn_median": 3.273286753654107,
+    "null_mean": {
+     "mean_diff": 2.110724892519876,
+     "median_diff": 2.418947819057433,
+     "mean_logratio": 0.3937119779085395,
+     "mean_dsim": 7.16438971322173,
+     "n_closer": -1.375,
+     "n_valid": -1.0
+    },
+    "n_valid": 0,
+    "observed": {
+     "mean_diff": 1.8734659312018977,
+     "median_diff": 1.736668304426289,
+     "mean_logratio": 0.38130151823491243,
+     "mean_dsim": 6.758894014308364,
+     "n_closer": 0.0,
+     "n_valid": 0.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.097362047760722,
+      "d_blocker": 3.7478573076387054,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 5.099309629889514,
+      "d_blocker": 3.5572367150819177,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 8.723803093744829,
+      "d_blocker": 6.155574724613269,
+      "blocker": "DCNP",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 5.389034648757676,
+      "d_blocker": 1.7458726317384494,
+      "blocker": "CEES",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 8.313845341281098,
+      "d_blocker": 7.533471872389729,
+      "blocker": "p-dichlorobenzene",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.0576623883200815,
+      "d_blocker": 3.378207121215563,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.402188636458698,
+      "d_blocker": 3.400652880289818,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 5.728243251624814,
+      "d_blocker": 4.008984599242982,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 9.512799804522029,
+      "d_blocker": 8.61907776375135,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 5.642593236998888,
+      "d_blocker": 3.905924932572599,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "VX",
+      "d_sim": 10.380992078033644,
+      "d_blocker": 7.686848365636737,
+      "blocker": "malathion",
+      "matched": false
+     }
+    ],
+    "n_compounds": 35,
+    "n_dims": 38,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME"
+    ]
+   },
+   "plus_all_recomputed": {
+    "p": {
+     "mean_diff": 0.44585561497326204,
+     "median_diff": 0.48495989304812837,
+     "mean_logratio": 0.5188836898395722,
+     "mean_dsim": 0.3963903743315508,
+     "n_closer": 1.0,
+     "n_valid": 1.0
+    },
+    "n_perm": 5984,
+    "nn_median": 3.0084622826077845,
+    "null_mean": {
+     "mean_diff": 2.0536101502642166,
+     "median_diff": 2.125586401562847,
+     "mean_logratio": 0.38506161039763687,
+     "mean_dsim": 7.278465167173239,
+     "n_closer": -0.9705882352941176,
+     "n_valid": -0.6176470588235294
+    },
+    "n_valid": 0,
+    "observed": {
+     "mean_diff": 1.9876783879364148,
+     "median_diff": 2.108159144644697,
+     "mean_logratio": 0.3973017626520436,
+     "mean_dsim": 7.128688785476664,
+     "n_closer": 0.0,
+     "n_valid": 0.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.390019699114533,
+      "d_blocker": 3.5447240245942178,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 5.3930195610515455,
+      "d_blocker": 3.359690211869211,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 9.584425805834412,
+      "d_blocker": 6.89894478286884,
+      "blocker": "DCNP",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 5.241547182513808,
+      "d_blocker": 1.7764096837310963,
+      "blocker": "CEES",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 9.117104612443358,
+      "d_blocker": 8.257859078601827,
+      "blocker": "p-dichlorobenzene",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.448709716210726,
+      "d_blocker": 3.657243320877635,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.799361910880805,
+      "d_blocker": 3.691202766236108,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 6.162688668239131,
+      "d_blocker": 4.239070852532465,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 9.834620400228266,
+      "d_blocker": 9.437959945053098,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 5.93943250737705,
+      "d_blocker": 3.756465917275266,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "VX",
+      "d_sim": 10.504646576349652,
+      "d_blocker": 7.931543789302955,
+      "blocker": "DIMP",
+      "matched": false
+     }
+    ],
+    "n_compounds": 45,
+    "n_dims": 37,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME"
+    ]
+   },
+   "plus_all_columns_fixed": {
+    "p": {
+     "mean_diff": 0.42780748663101603,
+     "median_diff": 0.48495989304812837,
+     "mean_logratio": 0.5008355614973262,
+     "mean_dsim": 0.37817513368983957,
+     "n_closer": 1.0,
+     "n_valid": 1.0
+    },
+    "n_perm": 5984,
+    "nn_median": 3.0084622826077845,
+    "null_mean": {
+     "mean_diff": 2.124587048266431,
+     "median_diff": 2.204311589115743,
+     "mean_logratio": 0.39383023119413774,
+     "mean_dsim": 7.350249540371604,
+     "n_closer": -0.9705882352941176,
+     "n_valid": -0.6176470588235294
+    },
+    "n_valid": 0,
+    "observed": {
+     "mean_diff": 2.022177190063042,
+     "median_diff": 2.108159144644697,
+     "mean_logratio": 0.40068346189306187,
+     "mean_dsim": 7.163187587603289,
+     "n_closer": 0.0,
+     "n_valid": 0.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.390019699114533,
+      "d_blocker": 3.5447240245942178,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 5.3930195610515455,
+      "d_blocker": 3.359690211869211,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 9.584425805834412,
+      "d_blocker": 6.89894478286884,
+      "blocker": "DCNP",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 5.241547182513808,
+      "d_blocker": 1.7764096837310963,
+      "blocker": "CEES",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 9.117104612443358,
+      "d_blocker": 8.257859078601827,
+      "blocker": "p-dichlorobenzene",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.448709716210726,
+      "d_blocker": 3.657243320877635,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.799361910880805,
+      "d_blocker": 3.691202766236108,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 6.162688668239131,
+      "d_blocker": 4.239070852532465,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 10.055832059883757,
+      "d_blocker": 9.437959945053098,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 5.93943250737705,
+      "d_blocker": 3.756465917275266,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "VX",
+      "d_sim": 10.662921740087056,
+      "d_blocker": 7.931543789302955,
+      "blocker": "DIMP",
+      "matched": false
+     }
+    ],
+    "n_compounds": 45,
+    "n_dims": 38,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME"
+    ]
+   },
+   "plus_all_dimp_designated": {
+    "p": {
+     "mean_diff": 0.3284457478005865,
+     "median_diff": 0.09168535449370364,
+     "mean_logratio": 0.41185095739175437,
+     "mean_dsim": 0.25219941348973607,
+     "n_closer": 0.6776349836122132,
+     "n_valid": 1.0
+    },
+    "n_perm": 46376,
+    "nn_median": 3.0084622826077845,
+    "null_mean": {
+     "mean_diff": 1.7300482710037208,
+     "median_diff": 1.7877764874319055,
+     "mean_logratio": 0.3323331896735383,
+     "mean_dsim": 6.9840019970579545,
+     "n_closer": -1.2941176470588236,
+     "n_valid": -0.8235294117647058
+    },
+    "n_valid": 0,
+    "observed": {
+     "mean_diff": 1.5034951206543687,
+     "median_diff": 0.8592455338415306,
+     "mean_logratio": 0.3224026893613856,
+     "mean_dsim": 6.655816249354573,
+     "n_closer": -1.0,
+     "n_valid": 0.0
+    },
+    "agents": [
+     {
+      "agent": "sarin (GB)",
+      "d_sim": 4.390019699114533,
+      "d_blocker": 3.5447240245942178,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "soman (GD)",
+      "d_sim": 4.16251083489839,
+      "d_blocker": 3.359690211869211,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "tabun (GA)",
+      "d_sim": 9.584425805834412,
+      "d_blocker": 6.89894478286884,
+      "blocker": "DCNP",
+      "matched": false
+     },
+     {
+      "agent": "sulfur mustard (HD)",
+      "d_sim": 5.241547182513808,
+      "d_blocker": 1.7764096837310963,
+      "blocker": "CEES",
+      "matched": false
+     },
+     {
+      "agent": "lewisite 1 (L)",
+      "d_sim": 9.117104612443358,
+      "d_blocker": 8.257859078601827,
+      "blocker": "p-dichlorobenzene",
+      "matched": false
+     },
+     {
+      "agent": "hydrogen cyanide (AC)",
+      "d_sim": 6.448709716210726,
+      "d_blocker": 3.657243320877635,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "cyanogen chloride (CK)",
+      "d_sim": 5.799361910880805,
+      "d_blocker": 3.691202766236108,
+      "blocker": "acetonitrile",
+      "matched": false
+     },
+     {
+      "agent": "phosgene (CG)",
+      "d_sim": 6.162688668239131,
+      "d_blocker": 4.239070852532465,
+      "blocker": "ethyl acetate",
+      "matched": false
+     },
+     {
+      "agent": "chloropicrin (PS)",
+      "d_sim": 9.834620400228266,
+      "d_blocker": 9.437959945053098,
+      "blocker": "chloroform",
+      "matched": false
+     },
+     {
+      "agent": "cyclosarin (GF)",
+      "d_sim": 4.541446123233919,
+      "d_blocker": 3.756465917275266,
+      "blocker": "DFP",
+      "matched": false
+     },
+     {
+      "agent": "VX",
+      "d_sim": 7.931543789302955,
+      "d_blocker": 8.055961832062481,
+      "blocker": "malathion",
+      "matched": false
+     }
+    ],
+    "n_compounds": 45,
+    "n_dims": 37,
+    "designated": [
+     "DMMP",
+     "dichloromethane",
+     "DPGME",
+     "DIMP"
+    ],
+    "misread_against_k3_null": {
+     "note": "k=3 귀무에 k=4 관측을 대고 읽은 값. 군크기가 다르면 k 개 추출의 최소값 분포가 달라지므로 기준분포가 아니다. 보고값이 아니라 오독의 크기를 적는다.",
+     "observed_k4": 1.5034951206543687,
+     "null_mean_k3": 2.0536101502642166,
+     "null_mean_k4": 1.7300482710037208,
+     "p_if_read_against_k3": 0.15023395721925134,
+     "p_correct_k4": 0.3284457478005865
+    }
+   },
+   "columns_only_in_baseline": [
+    "is_organophosphorus"
+   ],
+   "columns_only_in_extended": []
+  }
+ }
+}

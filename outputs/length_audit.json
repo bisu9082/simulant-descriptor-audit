@@ -1,0 +1,15 @@
+{
+ "body_words": 9153,
+ "caption_words": 145,
+ "text_words_tokens": 11700,
+ "text_words_norefs": 9597,
+ "abstract_words": 223,
+ "front_words": 76,
+ "figure_words": 500,
+ "text_words": 11304,
+ "ref_words": 1707,
+ "n_figures": 1,
+ "n_tables": 0,
+ "table_words": 0,
+ "acs_pages": 11.8
+}

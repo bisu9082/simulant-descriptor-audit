@@ -1,0 +1,401 @@
+{
+ "generated_by": "designation_failure_audit.py",
+ "threshold": 2.0,
+ "n_cells": 25,
+ "cell_names": [
+  "match_rule/panel28_incumbent3/deterministic/wide",
+  "match_rule/panel28_incumbent3/deterministic/narrow",
+  "match_rule/panel28_incumbent3/deterministic/literal",
+  "match_rule/panel28_incumbent3/legacy/wide",
+  "match_rule/panel28_incumbent3/legacy/narrow",
+  "match_rule/panel28_incumbent3/legacy/literal",
+  "match_rule/panel35_incumbent3/deterministic/wide",
+  "match_rule/panel35_incumbent3/deterministic/narrow",
+  "match_rule/panel35_incumbent3/deterministic/literal",
+  "match_rule/panel35_incumbent3/legacy/wide",
+  "match_rule/panel35_incumbent3/legacy/narrow",
+  "match_rule/panel35_incumbent3/legacy/literal",
+  "match_rule/panel35_incumbent_plus_lit8/deterministic/wide",
+  "match_rule/panel35_incumbent_plus_lit8/deterministic/narrow",
+  "match_rule/panel35_incumbent_plus_lit8/deterministic/literal",
+  "match_rule/panel35_incumbent_plus_lit8/legacy/wide",
+  "match_rule/panel35_incumbent_plus_lit8/legacy/narrow",
+  "match_rule/panel35_incumbent_plus_lit8/legacy/literal",
+  "sparse/baseline",
+  "sparse/drop_binary_nonzero_le_1",
+  "sparse/drop_binary_nonzero_le_2",
+  "sparse/drop_binary_nonzero_le_3",
+  "sparse/drop_binary_nonzero_le_4",
+  "sparse/drop_binary_nonzero_le_5",
+  "sparse/drop_cardinality_le_5"
+ ],
+ "agents": {
+  "VX": {
+   "n_cells": 25,
+   "n_match": 0,
+   "invariant_fail": true,
+   "invariant_match": false,
+   "d_norm_min": 2.538,
+   "d_norm_max": 3.0597,
+   "n_cells_over_threshold": 25,
+   "n_cells_blocked": 14,
+   "n_cells_blocker_unrecorded": 7,
+   "fail_mode": "threshold_in_every_failing_cell",
+   "n_match_no_threshold": 4,
+   "n_fail_no_threshold": 14,
+   "n_undetermined_no_threshold": 7,
+   "blockers": [
+    "malathion",
+    "sulfur mustard (HD)"
+   ],
+   "nearest_designated": [
+    "DCP",
+    "DFP",
+    "DMMP",
+    "DPGME"
+   ]
+  },
+  "cyanogen chloride (CK)": {
+   "n_cells": 25,
+   "n_match": 0,
+   "invariant_fail": true,
+   "invariant_match": false,
+   "d_norm_min": 1.4463,
+   "d_norm_max": 1.7076,
+   "n_cells_over_threshold": 0,
+   "n_cells_blocked": 18,
+   "n_cells_blocker_unrecorded": 7,
+   "fail_mode": "blocker_only_where_recorded",
+   "n_match_no_threshold": 0,
+   "n_fail_no_threshold": 25,
+   "n_undetermined_no_threshold": 0,
+   "blockers": [
+    "acetonitrile",
+    "hydrogen cyanide (AC)"
+   ],
+   "nearest_designated": [
+    "dichloromethane"
+   ]
+  },
+  "hydrogen cyanide (AC)": {
+   "n_cells": 25,
+   "n_match": 0,
+   "invariant_fail": true,
+   "invariant_match": false,
+   "d_norm_min": 1.5855,
+   "d_norm_max": 1.8663,
+   "n_cells_over_threshold": 0,
+   "n_cells_blocked": 18,
+   "n_cells_blocker_unrecorded": 7,
+   "fail_mode": "blocker_only_where_recorded",
+   "n_match_no_threshold": 0,
+   "n_fail_no_threshold": 25,
+   "n_undetermined_no_threshold": 0,
+   "blockers": [
+    "acetonitrile",
+    "cyanogen chloride (CK)"
+   ],
+   "nearest_designated": [
+    "dichloromethane"
+   ]
+  },
+  "lewisite 1 (L)": {
+   "n_cells": 25,
+   "n_match": 0,
+   "invariant_fail": true,
+   "invariant_match": false,
+   "d_norm_min": 1.6295,
+   "d_norm_max": 2.3591,
+   "n_cells_over_threshold": 19,
+   "n_cells_blocked": 18,
+   "n_cells_blocker_unrecorded": 7,
+   "fail_mode": "mixed",
+   "n_match_no_threshold": 0,
+   "n_fail_no_threshold": 24,
+   "n_undetermined_no_threshold": 1,
+   "blockers": [
+    "p-dichlorobenzene"
+   ],
+   "nearest_designated": [
+    "CEES",
+    "DMMP",
+    "dichloromethane"
+   ]
+  },
+  "phosgene (CG)": {
+   "n_cells": 25,
+   "n_match": 0,
+   "invariant_fail": true,
+   "invariant_match": false,
+   "d_norm_min": 1.6002,
+   "d_norm_max": 1.6901,
+   "n_cells_over_threshold": 0,
+   "n_cells_blocked": 18,
+   "n_cells_blocker_unrecorded": 7,
+   "fail_mode": "blocker_only_where_recorded",
+   "n_match_no_threshold": 0,
+   "n_fail_no_threshold": 25,
+   "n_undetermined_no_threshold": 0,
+   "blockers": [
+    "ethyl acetate"
+   ],
+   "nearest_designated": [
+    "dichloromethane"
+   ]
+  },
+  "chloropicrin (PS)": {
+   "n_cells": 25,
+   "n_match": 1,
+   "invariant_fail": false,
+   "invariant_match": false,
+   "d_norm_min": 1.7379,
+   "d_norm_max": 2.8216,
+   "n_cells_over_threshold": 22,
+   "n_cells_blocked": 18,
+   "n_cells_blocker_unrecorded": 6,
+   "fail_mode": "mixed",
+   "n_match_no_threshold": 1,
+   "n_fail_no_threshold": 20,
+   "n_undetermined_no_threshold": 4,
+   "blockers": [
+    "chloroform"
+   ],
+   "nearest_designated": [
+    "DCP",
+    "DMMP"
+   ]
+  },
+  "sulfur mustard (HD)": {
+   "n_cells": 25,
+   "n_match": 8,
+   "invariant_fail": false,
+   "invariant_match": false,
+   "d_norm_min": 0.5338,
+   "d_norm_max": 1.7404,
+   "n_cells_over_threshold": 0,
+   "n_cells_blocked": 12,
+   "n_cells_blocker_unrecorded": 5,
+   "fail_mode": "blocker_only_where_recorded",
+   "n_match_no_threshold": 8,
+   "n_fail_no_threshold": 17,
+   "n_undetermined_no_threshold": 0,
+   "blockers": [
+    "CEES",
+    "n-hexane"
+   ],
+   "nearest_designated": [
+    "CEES",
+    "DPGME",
+    "dichloromethane"
+   ]
+  },
+  "tabun (GA)": {
+   "n_cells": 25,
+   "n_match": 15,
+   "invariant_fail": false,
+   "invariant_match": false,
+   "d_norm_min": 1.1604,
+   "d_norm_max": 2.5485,
+   "n_cells_over_threshold": 10,
+   "n_cells_blocked": 6,
+   "n_cells_blocker_unrecorded": 1,
+   "fail_mode": "threshold_in_every_failing_cell",
+   "n_match_no_threshold": 18,
+   "n_fail_no_threshold": 6,
+   "n_undetermined_no_threshold": 1,
+   "blockers": [
+    "DCNP",
+    "dichlorvos"
+   ],
+   "nearest_designated": [
+    "DCNP",
+    "DMMP",
+    "DPGME"
+   ]
+  },
+  "cyclosarin (GF)": {
+   "n_cells": 25,
+   "n_match": 17,
+   "invariant_fail": false,
+   "invariant_match": false,
+   "d_norm_min": 1.1116,
+   "d_norm_max": 1.6041,
+   "n_cells_over_threshold": 0,
+   "n_cells_blocked": 8,
+   "n_cells_blocker_unrecorded": 0,
+   "fail_mode": "blocker_only",
+   "n_match_no_threshold": 17,
+   "n_fail_no_threshold": 8,
+   "n_undetermined_no_threshold": 0,
+   "blockers": [
+    "DFP",
+    "soman (GD)"
+   ],
+   "nearest_designated": [
+    "DFP",
+    "DMMP",
+    "DPGME"
+   ]
+  },
+  "sarin (GB)": {
+   "n_cells": 25,
+   "n_match": 17,
+   "invariant_fail": false,
+   "invariant_match": false,
+   "d_norm_min": 0.7426,
+   "d_norm_max": 1.187,
+   "n_cells_over_threshold": 0,
+   "n_cells_blocked": 8,
+   "n_cells_blocker_unrecorded": 0,
+   "fail_mode": "blocker_only",
+   "n_match_no_threshold": 17,
+   "n_fail_no_threshold": 8,
+   "n_undetermined_no_threshold": 0,
+   "blockers": [
+    "DFP",
+    "soman (GD)"
+   ],
+   "nearest_designated": [
+    "DFP",
+    "DMMP"
+   ]
+  },
+  "soman (GD)": {
+   "n_cells": 25,
+   "n_match": 17,
+   "invariant_fail": false,
+   "invariant_match": false,
+   "d_norm_min": 1.0,
+   "d_norm_max": 1.4583,
+   "n_cells_over_threshold": 0,
+   "n_cells_blocked": 8,
+   "n_cells_blocker_unrecorded": 0,
+   "fail_mode": "blocker_only",
+   "n_match_no_threshold": 17,
+   "n_fail_no_threshold": 8,
+   "n_undetermined_no_threshold": 0,
+   "blockers": [
+    "DFP",
+    "cyclosarin (GF)",
+    "sarin (GB)"
+   ],
+   "nearest_designated": [
+    "DFP",
+    "DMMP"
+   ]
+  }
+ },
+ "invariant_failures": [
+  "VX",
+  "cyanogen chloride (CK)",
+  "hydrogen cyanide (AC)",
+  "lewisite 1 (L)",
+  "phosgene (CG)"
+ ],
+ "invariant_failures_threshold_in_audit": [
+  "cyanogen chloride (CK)",
+  "hydrogen cyanide (AC)",
+  "lewisite 1 (L)",
+  "phosgene (CG)"
+ ],
+ "n_agents": 11,
+ "n_invariant_failures": 5,
+ "n_invariant_failures_threshold_in_audit": 4,
+ "n_distinct_verdict_vectors": 7,
+ "verdict_vectors": [
+  {
+   "matched": [
+    "cyclosarin (GF)",
+    "sarin (GB)",
+    "soman (GD)",
+    "tabun (GA)"
+   ],
+   "n_cells": 6,
+   "cells": [
+    "match_rule/panel28_incumbent3/legacy/narrow",
+    "match_rule/panel28_incumbent3/legacy/wide",
+    "sparse/drop_binary_nonzero_le_1",
+    "sparse/drop_binary_nonzero_le_2",
+    "sparse/drop_binary_nonzero_le_4",
+    "sparse/drop_binary_nonzero_le_5"
+   ]
+  },
+  {
+   "matched": [
+    "cyclosarin (GF)",
+    "sarin (GB)",
+    "soman (GD)"
+   ],
+   "n_cells": 5,
+   "cells": [
+    "match_rule/panel28_incumbent3/deterministic/narrow",
+    "match_rule/panel28_incumbent3/deterministic/wide",
+    "match_rule/panel35_incumbent3/deterministic/narrow",
+    "match_rule/panel35_incumbent3/legacy/narrow",
+    "sparse/baseline"
+   ]
+  },
+  {
+   "matched": [],
+   "n_cells": 5,
+   "cells": [
+    "match_rule/panel28_incumbent3/deterministic/literal",
+    "match_rule/panel35_incumbent3/deterministic/literal",
+    "match_rule/panel35_incumbent3/deterministic/wide",
+    "match_rule/panel35_incumbent3/legacy/literal",
+    "match_rule/panel35_incumbent3/legacy/wide"
+   ]
+  },
+  {
+   "matched": [
+    "cyclosarin (GF)",
+    "sarin (GB)",
+    "soman (GD)",
+    "sulfur mustard (HD)",
+    "tabun (GA)"
+   ],
+   "n_cells": 5,
+   "cells": [
+    "match_rule/panel35_incumbent_plus_lit8/deterministic/narrow",
+    "match_rule/panel35_incumbent_plus_lit8/deterministic/wide",
+    "match_rule/panel35_incumbent_plus_lit8/legacy/narrow",
+    "match_rule/panel35_incumbent_plus_lit8/legacy/wide",
+    "sparse/drop_binary_nonzero_le_3"
+   ]
+  },
+  {
+   "matched": [
+    "sulfur mustard (HD)",
+    "tabun (GA)"
+   ],
+   "n_cells": 2,
+   "cells": [
+    "match_rule/panel35_incumbent_plus_lit8/deterministic/literal",
+    "match_rule/panel35_incumbent_plus_lit8/legacy/literal"
+   ]
+  },
+  {
+   "matched": [
+    "tabun (GA)"
+   ],
+   "n_cells": 1,
+   "cells": [
+    "match_rule/panel28_incumbent3/legacy/literal"
+   ]
+  },
+  {
+   "matched": [
+    "chloropicrin (PS)",
+    "cyclosarin (GF)",
+    "sarin (GB)",
+    "soman (GD)",
+    "sulfur mustard (HD)",
+    "tabun (GA)"
+   ],
+   "n_cells": 1,
+   "cells": [
+    "sparse/drop_cardinality_le_5"
+   ]
+  }
+ ]
+}

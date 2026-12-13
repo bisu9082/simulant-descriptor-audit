@@ -1,0 +1,37 @@
+__pycache__/
+*.pyc
+outputs/_log_*.txt
+outputs/*.zip
+# 2026-11-06 (9차). 전달용 패키지는 make_repo_update.sh 가 매번 새로
+# 만드는 11MB 빌드 산물인데 저장소 루트라 추적되고 있었다. 돌릴 때마다
+# 미커밋 변경으로 남아 실제 작업 변경을 가린다.
+simulant_repo_update_*.zip
+paper_acs/*.aux
+paper_acs/*.log
+paper_acs/*.out
+paper_acs/*.bbl
+paper_acs/*.blg
+paper_acs/*.spl
+paper_acs/*.synctex.gz
+paper_acs/acs-*.bib
+
+# 공개 예치물에서 빼되 디스크에는 남긴다.
+# - outputs/_superseded/ 는 파이프라인이 만들지 않는 폐기본이다. 재현자가
+#   현행 산출물과 구별할 방법이 없다.
+# - sources/ 의 내부 검토 기록은 예치물이 아니다. 원고가 저장소를
+#   예치물로 인용하므로 심사자가 저자의 내부 검토를 읽게 된다.
+#   Data Availability 가 선언하는 예치물 내용에도 들어 있지 않다.
+outputs/_superseded/
+sources/GATE8_*.md
+sources/T1_*.md
+sources/T2_*.md
+sources/NOTE_*.md
+
+# 2026-12-13. review/ 는 투고 전략·패널 기록·제3자 편집 통신을 담는다.
+# 이 저장소는 원고 Data availability 가 URL 로 인용하는 공개 예치물이므로
+# 여기에 두지 않는다 (19차 패널: ED-J1·ED-J2·EX-3 가 각각 Critical).
+review/
+
+# 2026-12-13. 작업 전달용 패치는 예치물이 아니다.
+# 패치에는 수정 전 저자 블록(공저자 연락처)이 남아 B0d 검사가 걸린다.
+*.patch
