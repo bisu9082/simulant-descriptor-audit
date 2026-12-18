@@ -6,15 +6,10 @@
 %
 % 추천 심사위원: Ku 결정으로 제출 시스템에서 공란으로 둔다.
 %       커버레터에 명단을 싣지 않는다.
-%   2026-11-15 확정. ACS 가 호스팅하는 두 페이지가 서로 다른 한도를 적어
-%   11-10 에는 보수적인 쪽(8면)을 따랐다. 투고 전 편집부에 물었고
-%   Managing Editor (Jie Fu) 가 2026-11-15 에 지배 지침을
-%   researcher-resources.acs.org/publish/author_guidelines?coden=ancham 으로
-%   지정했다 — Article 최대 10,000 단어, 도판-단어 환산 없음. 범주도 같은
-%   답신에서 Article 로 확정됐다(Perspective 아님). 8면 한도는 무효이므로
-%   분량 판단에 쓰지 말 것. 같은 지침이 본문 실험 절을 요구하고 '중요한
-%   실험 세부의 SI 배치' 를 금지한다.
-\documentclass[journal=ancham,manuscript=article,margin=1in]{achemso}
+%   2026-12-13. JCIM 저자지침 실측(Last updated: November 09, 2026):
+%   Article 에 분량 규정이 없다. 구 타깃의 면수·단어 한도는 분량 판단에
+%   쓰지 말 것.
+\documentclass[journal=jcisd8,manuscript=article,margin=1in]{achemso}
 % 2026-11-12. achemso 는 절 번호를 매기지 않는다. 그래서 본문의
 % Section~\ref{...} 10곳과 SI 의 M- 상호참조가 전부 빈 문자열로 조판되고
 % 있었다 (main.aux 의 newlabel 번호 칸이 비어 있고, PDF 에 'Section
@@ -953,6 +948,28 @@ distances move by under one per cent, the one agent whose distance moves enough
 to matter being tabun (Supporting Information Section~\ref{S-disc:detail}). What
 the larger panel supplies is diisopropyl fluorophosphate. A designation defended
 by a comparison that excludes the alternatives is not defended.
+Figure~\ref{fig:dof} sets out the same audit over every specification the test
+admits, with the choice each one makes recorded beneath it.
+
+\begin{figure}[tp]
+\centering
+\includegraphics[width=0.95\textwidth]{Fig_dof.png}
+\caption{The verdict moves with the analyst's choices rather than with the
+compounds. All 108 specifications are shown: two redundant-coordinate rules,
+three pool and designated-set constructions, three descriptor spaces and six
+test statistics, computed in the single deposited run
+(\texttt{outputs/shape\_reduction.json}) so that every point is comparable
+with every other. (a) Exact one-sided $p$ for each specification, ordered
+ascending; the dashed line is 0.05. (b) The option each specification takes, in
+the same order; the dashed line marks the last specification below 0.05. Eight
+specifications fall below 0.05, the smallest at 0.025, and none reaches the one
+per cent level. Six of the eight are on the twenty-eight-compound pool, none is
+in the electronic space, and keeping only the three inertial primitives leaves
+two.
+Section~\ref{sec:perm} gives the test and Supporting Information
+Section~\ref{S-meth:shape} the coordinate reduction.}
+\label{fig:dof}
+\end{figure}
 
 The contrast between the
 twenty-eight-compound structural cell and the electronic space will not carry a
@@ -968,6 +985,21 @@ primary panel we can establish neither that the incumbent simulants are closer
 to the agents than compounds drawn at random nor the opposite; what we can
 establish is that the compounds which would make the comparison informative were
 not in it.
+
+The evidence a designation rests on is not confined to one modality. The
+documents that name these compounds record an operational measurement, the
+descriptor spaces are computed from structure, the volatility axis is a
+measured physical property, and the array is a measured optical response. A
+designation asserts that a warrant earned in one of those carries into another,
+so the question that bears on it is whether the modalities agree about which
+compounds are close. Both pairings we can form were put to that question and
+neither establishes agreement. Distance on the measured volatility axis against
+the colour-difference matrices the array recorded reports none on the form we
+registered (Section~\ref{res:vol}); the descriptor spaces against those same
+matrices leave the correspondence untested rather than supported
+(Section~\ref{res:measured}). The modality in which these warrants were earned
+is the one the designating documents name, and it is not the modality the
+sensor literature uses them in.
 
 The inference audited here is a read-across. Read-across fills a gap for one
 substance from measured values on neighbours judged similar, and the practice
@@ -1119,6 +1151,20 @@ writing -- review and editing, supervision, project administration.
 \section*{Notes}
 The authors declare no competing financial interest.
 
+% 2026-12-15. JCIM 저자지침: Supporting Information 절은 그 이름으로 달고
+% Acknowledgement 와 참고문헌 앞에 둔다. 내용 기술은 문장이 아니라 나열로
+% 적고 파일 확장자를 포함한다 (지침이 'Figures S1-S3' 식 기술을 불충분한
+% 예로 명시한다).
+\section*{Supporting Information}
+The following file is available free of charge.
+
+Safety and volatility axes; descriptor construction, conformer dependence and
+the shape-coordinate reduction; the full permutation family and the
+multiplicity accounting schemes; dimensionality and subspace controls; the
+measured colorimetric array response; the scope of the documentary search; the
+predictive interpolation of the safety axis; the structural filter; and the
+analyst choices not fixed in advance, with the dual-use audit (PDF)
+
 % 2026-11-12. ACS 는 생성형 AI 사용 공시를 Acknowledgments 에 두도록 한다.
 % 종전에는 Notes 에 있었으므로 옮긴다. 도구·용도·검증 범위를
 % 함께 적는다.
@@ -1131,7 +1177,7 @@ consistency-check scripts. No numerical result was produced by the model: every
 value is read from the output of the deposited scripts. The authors reviewed and
 edited all content and take responsibility for it.
 
-\section*{Data and code availability}
+\section*{Data Availability Statement}
 % 예치 태그는 simulant-deposit-<날짜> 로 적는다. 이미 원격에 있는
 % 태그를 옮길 때는 --follow-tags 로는 되지 않고
 %   git push --force origin simulant-deposit-<날짜>

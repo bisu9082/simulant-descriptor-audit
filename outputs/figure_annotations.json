@@ -36,5 +36,11 @@
   "headline": "The comparison decides the answer",
   "panel_a": "valid matches of 11 agents: 0 (full panel), 3 (omit seven), 5 (eight desig.)",
   "panel_b": "smallest Benjamini-Hochberg q over 18 tests: 0.6299 (incumbent 3, full panel), 0.2122 (eight designated), 0.1632 (incumbent 3, seven omitted), 0.0008 (seven labels moved)"
+ },
+ "Fig_dof": {
+  "panel_a_count": "8 of 108 specifications fall below 0.05",
+  "panel_a_floor": "none falls below 0.01; the smallest is 0.025",
+  "panel_b_pool": "6 of the 8 are on the twenty-eight-compound pool",
+  "panel_b_rule": "6 of the 8 keep the nine shape coordinates, 2 survive the reduction"
  }
 }

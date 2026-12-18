@@ -31,7 +31,7 @@ if [ "$1" = '--figs' ]; then
   # 첨부다 — 둘 다 이 목록에 있어야 '분석 재실행 + 빌드' 가 outputs/ 의
   # 모든 PNG 를 실제로 갱신한다. 종전에는 GA 가 빌드 바깥에 있었으므로
   # mtime 만 뒤처져 검증기가 멈췄다 (내용은 일치했다).
-  for s in make_fig_main.py make_fig_h1.py make_fig_mde.py \
+  for s in make_fig_main.py make_fig_h1.py make_fig_mde.py make_fig_dof.py \
            make_fig_toxicity.py make_toc_acs.py make_ga.py; do
     if [ ! -f "$s" ]; then
       echo "[fig] $s 없음 — 목록이 저장소와 어긋났다"; exit 1
@@ -49,7 +49,7 @@ fi
 
 # toc_acs.png 은 ACS 의 TOC 그래픽이다 (3.25 x 1.75 in 실척).
 # 종전 구 평행본 빌드는 TOC 를 paper/ 로 복사하지 않아 본문이 참조할 수 없었다.
-for f in Fig_main.png Fig_spaces.png Fig_plocal.png Fig_h1.png \
+for f in Fig_main.png Fig_spaces.png Fig_plocal.png Fig_h1.png Fig_dof.png \
          Fig_mde.png Fig_toxicity.png toc_acs.png; do
   if [ -f "outputs/$f" ]; then
     cp -p "outputs/$f" "paper/$f"

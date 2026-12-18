@@ -1,15 +1,15 @@
 {
- "body_words": 9153,
- "caption_words": 145,
- "text_words_tokens": 11700,
- "text_words_norefs": 9597,
+ "body_words": 9397,
+ "caption_words": 282,
+ "text_words_tokens": 12086,
+ "text_words_norefs": 9978,
  "abstract_words": 223,
  "front_words": 76,
- "figure_words": 500,
- "text_words": 11304,
+ "figure_words": 1000,
+ "text_words": 11685,
  "ref_words": 1707,
- "n_figures": 1,
+ "n_figures": 2,
  "n_tables": 0,
  "table_words": 0,
- "acs_pages": 11.8
+ "acs_pages": 12.69
 }

@@ -1458,6 +1458,33 @@ def load_facts():
         f['nopatho_elec_p'] = float(_nop['B_electronic']['p_one_sided'])
         f['nopatho_merged_p'] = float(_nop['C_merged']['p_one_sided'])
 
+    # 2026-12-13 신설. 본문 2번째 도판(Fig_dof)이 그리는 사양 집합.
+    # 도판은 shape_reduction.json 한 파일만 읽어 2(중복좌표 규칙) x 3(풀·지정
+    # 집합) x 3(공간) x 6(통계량) = 108 사양의 p 를 그린다. 캡션이 말하는
+    # 개수를 본문 검사와 같은 규칙으로 묶어 둔다.
+    if _os.path.exists('outputs/shape_reduction.json'):
+        _V = json.load(open('outputs/shape_reduction.json'))['variants']
+        _CFG = ('panel28_incumbent3', 'panel35_incumbent3',
+                'panel35_incumbent_plus_lit8')
+        _SPC = ('structural', 'electronic3', 'merged')
+        _STT = ('mean_diff', 'median_diff', 'mean_logratio', 'mean_dsim',
+                'n_closer', 'n_valid')
+        _spec = []
+        for _rule in ('full', 'reduced'):
+            for _cfg in _CFG:
+                for _sp in _SPC:
+                    _st = _V[_rule][_cfg][_sp]['statistics']
+                    for _k in _STT:
+                        _spec.append((_rule, _cfg, float(_st[_k]['p'])))
+        f['dof_n_specs'] = len(_spec)
+        f['dof_n_sig'] = sum(1 for _r in _spec if _r[2] < 0.05)
+        f['dof_n_sig_28'] = sum(1 for _r in _spec
+                                if _r[2] < 0.05
+                                and _r[1] == 'panel28_incumbent3')
+        f['dof_n_sig_reduced'] = sum(1 for _r in _spec
+                                     if _r[2] < 0.05 and _r[0] == 'reduced')
+        f['dof_p_min'] = min(_r[2] for _r in _spec)
+
     # 2026-10-25 신설. DFT 대조 수치가 SI 에 들어갔다. GFN2 의 omega 축에서
     # 끌어낸 순서가 방법 종속임을 보이는 값들이므로 산출물에 묶는다.
     if _os.path.exists('outputs/dft_vs_gfn2.csv'):
@@ -2954,6 +2981,16 @@ LITERATURE = {
 
 CHECKS = [
     # 2026-11-02. ACS 2.1 전제를 떠받치는 문헌 수치. 값의 출처는 LITERATURE.
+    # 2026-12-13. 본문 2번째 도판 캡션이 적는 사양 개수와 최소 p.
+    # 값은 outputs/shape_reduction.json 에서 직접 센다.
+    ('dof_n_specs', [r'All (\d+) specifications are shown'], 0),
+    ('dof_p_min', [r'the smallest at ([\d.]+)'], 0.0005),
+    ('dof_n_sig', [r'(Eight|Seven|Nine|Six|Ten|Eleven)\s*\n?specifications '
+                   r'fall below 0\.05'], 0),
+    ('dof_n_sig_28', [r'(Six|Five|Seven|Eight|Four) of the eight are on the '
+                      r'twenty-eight-compound pool'], 0),
+    ('dof_n_sig_reduced', [r'keeping only the three inertial primitives '
+                           r'leaves\s*\n?(two|one|three|zero|four)'], 0),
     ('lit_d1_acc', [r'dimethyl methylphosphonate at (\d+)\\%\s*\n?accuracy'], 0),
     ('lit_d1_vis', [r'against (\d+\.\d)\\% under visible illumination alone'], 0.001),
     ('lit_d2_acc', [r'all seven agents at an accuracy of\s*\n?(\d\.\d{3})'], 0.0005),
@@ -5432,7 +5469,10 @@ def main():
     import re as _r4
     _ms = open(TEX).read()
     _jm = _r4.search(r'journal=(\w+)', _ms)
-    _JOURNAL_OF = {'ancham': 'analytical chemistry',
+    # 2026-12-15. 지도에 현 타깃이 없으면 _target 이 None 이 되어 이 검사가
+    # 조용히 꺼진다. 코드를 바꿀 때마다 여기도 같이 넣을 것.
+    _JOURNAL_OF = {'jcisd8': 'journal of chemical information and modeling',
+                   'ancham': 'analytical chemistry',
                    'ascefj': 'acs sensors'}
     _target = _JOURNAL_OF.get(_jm.group(1).lower()) if _jm else None
     if _target:

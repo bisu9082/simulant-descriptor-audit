@@ -298,19 +298,19 @@
   },
   {
    "key": "len_pages",
-   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 11.8)",
+   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 12.62)",
    "exempt": true,
    "reason": "분량 수치 구 평행본 커버레터 미수록"
   },
   {
    "key": "len_body",
-   "line": "len_body: 본문에서 문맥을 찾지 못함 (값 9153)",
+   "line": "len_body: 본문에서 문맥을 찾지 못함 (값 9329)",
    "exempt": true,
    "reason": "커버레터가 총계와 면수만 적는다 — len_text_words 로 대조"
   },
   {
    "key": "len_figs",
-   "line": "len_figs: 본문에서 문맥을 찾지 못함 (값 1)",
+   "line": "len_figs: 본문에서 문맥을 찾지 못함 (값 2)",
    "exempt": true,
    "reason": "분량 수치 구 평행본 커버레터 미수록"
   },
@@ -484,7 +484,7 @@
   },
   {
    "key": "len_pages",
-   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 11.8)",
+   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 12.62)",
    "exempt": true,
    "reason": "분량 수치 구 평행본 커버레터 미수록"
   },
