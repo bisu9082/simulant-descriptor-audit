@@ -36,10 +36,9 @@ RULES = [
      r'(instead gives\s*\n?)([\d,]+)', 'comma'),
     ('text_words_norefs',
      r'(manuscript is\s*\n?)([\d,]+)( words)', 'comma'),
-    # 2026-11-15. 8면 기준 3개 규칙(text_plus_fig / acs_pages / acs_overage)을
-    # 제거했다. 편집부(Jie Fu, Managing Editor, 2026-11-15)가 지배 지침을
-    # researcher-resources 판 10,000단어로 지정했고, 그 판에는 도판 환산이
-    # 없다. 커버레터가 8면 환산치를 더는 적지 않으므로 되쓸 대상도 없다.
+    # 면수 환산 3개 규칙(text_plus_fig / acs_pages / acs_overage)을
+    # 제거했다. 현 타깃은 도판 환산을 두지 않고 커버레터도 환산치를
+    # 적지 않으므로 되쓸 대상이 없다.
     # length_audit.json 은 계속 acs_pages 를 계산하므로, 기준이 다시 바뀌면
     # 규칙만 되살리면 된다.
 ]
@@ -48,7 +47,7 @@ RULES = [
 def main():
     a = json.load(open(AUDIT))
     a['text_plus_fig'] = a['text_words'] + a['figure_words']
-    # 8면 한도 초과분. 커버레터가 숫자로 적으므로 여기서 함께 되쓴다.
+    # 면수 환산의 잔여 항목. 커버레터는 이 값을 적지 않는다.
     a['acs_overage'] = a['acs_pages'] - 8.0
     src = open(TEX, encoding='utf-8').read()
     out, changed = src, []

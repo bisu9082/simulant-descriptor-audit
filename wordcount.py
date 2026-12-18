@@ -153,11 +153,8 @@ def main():
     print(f'  ACS 환산 {pages:.2f}면 = (본문{n_body} + 초록{_abs} + 참고문헌{refs}'
           f' + 표제{_front} + 도판{len(figs)}장 x500'
           f' + 표{sum(tabs)}) / 1000   (TOC 제외)')
-    # 2026-11-16. 8면 한도 경고를 거뒀다. 편집부(Jie Fu, Managing Editor,
-    # 2026-11-15)가 지배 지침을 researcher-resources 판으로 지정했고 그
-    # 판은 10,000단어이며 도판 환산이 없다. 면수 환산은 참고로만 남긴다.
-    if text_words > 10000:
-        print(f'  ** 10,000단어 초과 {text_words - 10000} 단어 **')
+    # 현 타깃은 Article 에 분량 규정을 두지 않는다. 한도 경고를 두지
+    # 않고 면수 환산만 참고로 남긴다.
 
     # 2026-11-07. 커버레터가 분량을 숫자로 적으므로 그 숫자가 이 측정의
     # 결과여야 한다. verify_consistency.py 가 이 파일을 읽어 대조한다.

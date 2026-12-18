@@ -1866,11 +1866,9 @@ def load_facts():
     f['len_refs'] = _la['ref_words']
     f['len_pages'] = _la['acs_pages']
     f['len_text_words'] = _la['text_words']
-    # 2026-11-15. len_text_plus_fig / len_text_plus_fig2 등재를 제거했다.
-    # 두 값은 8면 한도의 도판 환산치였고, 편집부(Jie Fu, Managing Editor,
-    # 2026-11-15)가 지배 지침을 researcher-resources 판 10,000단어로
-    # 지정했다. 그 판에는 도판 환산이 없어 커버레터가 환산치를 더는 적지
-    # 않는다. 등재만 남기면 '검사 누락' 으로 FAIL 한다. 기준이 다시 바뀌면
+    # len_text_plus_fig / len_text_plus_fig2 등재를 제거했다. 두 값은
+    # 면수 환산치였고 현 타깃은 도판 환산을 두지 않아 커버레터가 적지
+    # 않는다. 등재만 남기면 '검사 누락' 으로 FAIL 한다. 기준이 바뀌면
     # 이 두 줄과 아래 앵커를 함께 되살릴 것.
     f['len_figs'] = _la['n_figures']
 
