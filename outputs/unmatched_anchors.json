@@ -304,7 +304,7 @@
   },
   {
    "key": "len_body",
-   "line": "len_body: 본문에서 문맥을 찾지 못함 (값 9398)",
+   "line": "len_body: 본문에서 문맥을 찾지 못함 (값 9405)",
    "exempt": true,
    "reason": "커버레터가 총계와 면수만 적는다 — len_text_words 로 대조"
   },
