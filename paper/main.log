@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.25)  18 DEC 2026 22:46
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.25)  19 DEC 2026 00:07
 entering extended mode
 **main
 (./main.tex
@@ -470,14 +470,14 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <6> on input line 95.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 119.
+(Font)              <10.95> on input line 121.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
 dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/sha
 re/texmf/fonts/enc/dvips/lm/lm-mathit.enc}] [2] [3] [4] [5] [6]
 LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 3
-43.
+45.
 
 (/usr/share/texmf/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -486,24 +486,24 @@ e/texmf/fonts/enc/dvips/lm/lm-mathex.enc}] [12] [13] [14]
 <Fig_main.png, id=64, 900.60464pt x 1120.185pt>
 File: Fig_main.png Graphic file (type png)
 <use Fig_main.png>
-Package pdftex.def Info: Fig_main.png  used on input line 604.
+Package pdftex.def Info: Fig_main.png  used on input line 606.
 (pdftex.def)             Requested size: 371.10359pt x 461.58633pt.
  [15] [16 <./Fig_main.png>] [17] [18] [19] [20] [21] [22]
 [23]
 <Fig_dof.png, id=95, 706.5597pt x 658.50015pt>
 File: Fig_dof.png Graphic file (type png)
 <use Fig_dof.png>
-Package pdftex.def Info: Fig_dof.png  used on input line 903.
+Package pdftex.def Info: Fig_dof.png  used on input line 905.
 (pdftex.def)             Requested size: 446.26617pt x 415.92236pt.
  [24] [25 <./Fig_dof.png>] [26] [27] [28] [29] [30] (./main.bbl [31]
 [32] [33] [34] [35] [36] [37] [38]) [39]
 <toc_acs.png, id=148, 234.8775pt x 126.4725pt>
 File: toc_acs.png Graphic file (type png)
 <use toc_acs.png>
-Package pdftex.def Info: toc_acs.png  used on input line 1156.
+Package pdftex.def Info: toc_acs.png  used on input line 1158.
 (pdftex.def)             Requested size: 234.87749pt x 126.47218pt.
 
-Underfull \vbox (badness 10000) detected at line 1156
+Underfull \vbox (badness 10000) detected at line 1158
  []
 
 [40 <./toc_acs.png>] (./main.aux)
@@ -530,7 +530,7 @@ m/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf
 2.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pf
 b></usr/share/texmf/fonts/type1/public/lm/lmtt12.pfb>
-Output written on main.pdf (40 pages, 3120374 bytes).
+Output written on main.pdf (40 pages, 3120549 bytes).
 PDF statistics:
  228 PDF objects out of 1000 (max. 8388607)
  146 compressed objects within 2 object streams
